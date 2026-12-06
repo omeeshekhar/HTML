@@ -74,8 +74,8 @@ body {
     margin-bottom: 30px;
 }
 #my-image {
-    height: 12rem;
-    width: 12rem;
+    height: 16rem;
+    width: 16rem;
     margin: auto;
     margin-top: -17vh;
 }
@@ -87,7 +87,7 @@ body {
     box-shadow: 1px 1px 10px 2px lightgray;
 }
 #about-para {
-    padding: 10px;
+    padding: 20px;
     width: 705;
     text-align: justify;
     color: rgb(32, 73, 96);

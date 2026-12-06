@@ -1,0 +1,29 @@
+#container {
+    height: 600px;
+    width: 600px;
+    background-color: cyan;
+    display: flex;
+    /* flex-wrap: wrap; */
+    /* flex-direction: row-reverse; */
+}
+#container div {
+    height: 200px;
+    width: 200px;
+}
+#div1 {
+    background-color: red;
+    flex-grow: 1;
+}
+#div2 {
+    background-color: blue;
+    flex-shrink: 4;
+}
+/* #div3 {
+    background-color: green;
+}
+#div4 {
+    background-color: maroon;
+}
+#div5 {
+    background-color: yellow;
+} */
