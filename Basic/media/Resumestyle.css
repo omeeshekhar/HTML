@@ -57,6 +57,33 @@ body {
     margin-bottom: 1.5rem;
 }
 
+/* section classes */
+section{
+    display: flex;
+    flex-direction: column;
+    /* border: 2px solid black;
+    height: 500px; */
+    align-items: center;
+    /* padding-bottom: 20px; */
+}
+
+section:nth-child(2n) {
+    background-color: rgb(227, 225, 216);
+}
+section:nth-child(2n+1) {
+    background-color: white;
+}
+.section-heading {
+width: auto;
+padding: 20px 10px 10px;
+font-weight: 400;
+}
+.section-heading span {
+    font-size: 60px;
+    color: rgb(32, 73, 96);
+}
+
+
 .social-icon li a i{
     padding: 10px;
     font-size: 1.5rem;
@@ -88,7 +115,7 @@ body {
 }
 #about-para {
     padding: 20px;
-    width: 705;
+    width: 705px;
     text-align: justify;
     color: rgb(32, 73, 96);
     line-height: 28px;
@@ -99,3 +126,41 @@ body {
     color: rgb(66, 66, 159);
     font-weight: 600;
 }
+
+/* skill-section */
+.skill-display {
+    width: 75%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.skill-progress {
+    width: 11rem;
+    height: 2.2rem;
+    background-color: lightgrey;
+    border-radius: 1rem;
+    box-shadow: 1px 1px 2px 1px #b9b9b9 inset;
+    margin: 25px;
+    overflow: hidden;
+}
+.skill-progress>div {
+    border-radius: 20px 0px 0px 20px;
+    box-shadow: 1px 1px 5px 2px rgb(200, 134, 134) ;
+}
+.skill-name span {
+    color: white;
+    font-size: 1.2rem;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+ /* Setting bakcground-color */
+ .mb-blue {
+    background-color: rgb(66, 66, 159);
+ }
+
+ /* percentage classes */
+ .fifty-percent {
+    height: inherit;
+    width: 50%;
+ }

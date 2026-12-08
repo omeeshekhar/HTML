@@ -3,27 +3,21 @@
     width: 600px;
     background-color: cyan;
     display: flex;
-    /* flex-wrap: wrap; */
-    /* flex-direction: row-reverse; */
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
 }
 #container div {
-    height: 200px;
-    width: 200px;
+    height: 100px;
+    /* max-height: 500px; */
+    width: 100px;
 }
 #div1 {
     background-color: red;
-    flex-grow: 1;
 }
 #div2 {
     background-color: blue;
-    flex-shrink: 4;
 }
-/* #div3 {
-    background-color: green;
-}
-#div4 {
+#div3 {
     background-color: maroon;
 }
-#div5 {
-    background-color: yellow;
-} */
